@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Scan - localhost</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#08080f;color:#e2e8f0;font-family:sans-serif;min-height:100vh}
+.hdr{background:linear-gradient(135deg,#08080f,#0f0f1a);border-bottom:1px solid #1e1e38;padding:28px 36px}
+h1{font-size:26px;font-weight:800;margin-bottom:8px}h1 span{color:#f87171}
+.meta{font-size:12px;color:#64748b;margin-top:8px}
+.risk{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:800;border:1px solid;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;padding:20px 36px}
+.stat{background:#0f0f1a;border:1px solid #1e1e38;border-radius:10px;padding:14px;text-align:center}
+.sv{font-size:26px;font-weight:800}.sl{font-size:10px;color:#64748b;text-transform:uppercase;margin-top:3px}
+.sec{padding:0 36px 28px}.st{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#64748b;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #1e1e38}
+.tw{background:#0f0f1a;border:1px solid #1e1e38;border-radius:10px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{background:#16162a;padding:9px 14px;text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#64748b;border-bottom:1px solid #1e1e38}{padding:9px 14px;border-bottom:1px solid #1e1e38;font-family:monospace}
+tr:last-child td{border-bottom:none}tr:hover td{background:rgba(255,255,255,0.02)}
+footer{text-align:center;padding:20px;font-size:11px;color:#64748b;border-top:1px solid #1e1e38;font-family:monospace}</style></head>
+<body><div class="hdr"><div style="font-size:11px;font-weight:600;color:#f87171;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px">🔐 Security Scan Report</div>
+<h1>Scan: <span>localhost</span></h1>
+<div class="meta">IP: 127.0.0.1 &nbsp;|&nbsp; Scanned: May 22, 2026 at 19:41 UTC &nbsp;|&nbsp; Open ports: 2 &nbsp;|&nbsp; Findings: 0</div>
+<div class="risk" style="color:#34d399;border-color:#34d39940;background:#34d39910">● Risk: CLEAN (0/100)</div></div>
+<div class="stats">
+<div class="stat"><div class="sv" style="color:#818cf8">2</div><div class="sl">Open Ports</div></div>
+<div class="stat"><div class="sv" style="color:#f87171">0</div><div class="sl">High</div></div>
+<div class="stat"><div class="sv" style="color:#fbbf24">0</div><div class="sl">Medium</div></div>
+<div class="stat"><div class="sv" style="color:#38bdf8">0</div><div class="sl">Low</div></div>
+<div class="stat"><div class="sv" style="color:#34d399">0</div><div class="sl">Risk Score</div></div></div>
+<div class="sec"><div class="st">🔓 Open Ports</div><div class="tw"><table>
+<thead><tr><th>Port</th><th>State</th><th>Service</th><th>Latency</th><th>Banner</th></tr></thead>
+<tbody><tr><td><span style='color:#818cf8;font-weight:600'>135</span></td><td><span style='background:rgba(52,211,153,0.12);color:#34d399;border:1px solid rgba(52,211,153,0.3);border-radius:4px;padding:2px 6px;font-size:10px;font-weight:700'>open</span></td><td>Microsoft Windows RPC</td><td>5.76 ms</td><td style='color:#64748b;font-size:11px'>-</td></tr><tr><td><span style='color:#818cf8;font-weight:600'>445</span></td><td><span style='background:rgba(52,211,153,0.12);color:#34d399;border:1px solid rgba(52,211,153,0.3);border-radius:4px;padding:2px 6px;font-size:10px;font-weight:700'>open</span></td><td>SMB</td><td>5.39 ms</td><td style='color:#64748b;font-size:11px'>-</td></tr></tbody></table></div></div>
+<div class="sec"><div class="st">⚠️ Findings & Recommendations</div><p style='color:#34d399;text-align:center;padding:20px;background:rgba(52,211,153,0.05);border:1px solid rgba(52,211,153,0.2);border-radius:8px'>No misconfigurations detected.</p></div>
+<footer>net-scanner v1.0.0 · May 22, 2026 at 19:41 UTC · Python · socket · nmap · Click</footer></body></html>
